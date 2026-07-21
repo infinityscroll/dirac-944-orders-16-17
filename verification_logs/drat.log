@@ -1,0 +1,270 @@
+command: python3 scripts/verify_package.py --proofs drat --verbose
+cases=11
+case_hashes=verified
+$ python3 scripts/verify_base_cnf.py --order 16 --partition 7,6,2 --cnf certificates/n16_7-6-2.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 163294, "cnf": "certificates/n16_7-6-2.cnf", "complete_partition_set": [[7, 6, 2], [7, 5, 3], [7, 4, 4], [6, 6, 3], [6, 5, 4], [5, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 48048, "degree_at_most_6": 102960, "neighbour_colour_forward_colour": 720, "neighbour_colour_forward_edge": 720, "neighbour_colour_reverse": 720, "neighbour_each_colour_at_least_2": 720, "neighbourhood_bipartite_negative": 1680, "neighbourhood_bipartite_positive": 1680, "root_neighbourhood": 15, "root_partition": 15, "witness_at_least_one_colour": 240, "witness_at_most_one_colour": 720, "witness_colour_anchor": 16, "witness_properness": 5040}, "order": 16, "partition": [7, 6, 2], "variables": 1800}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 16 --partition 7,5,3 --cnf certificates/n16_7-5-3.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 163294, "cnf": "certificates/n16_7-5-3.cnf", "complete_partition_set": [[7, 6, 2], [7, 5, 3], [7, 4, 4], [6, 6, 3], [6, 5, 4], [5, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 48048, "degree_at_most_6": 102960, "neighbour_colour_forward_colour": 720, "neighbour_colour_forward_edge": 720, "neighbour_colour_reverse": 720, "neighbour_each_colour_at_least_2": 720, "neighbourhood_bipartite_negative": 1680, "neighbourhood_bipartite_positive": 1680, "root_neighbourhood": 15, "root_partition": 15, "witness_at_least_one_colour": 240, "witness_at_most_one_colour": 720, "witness_colour_anchor": 16, "witness_properness": 5040}, "order": 16, "partition": [7, 5, 3], "variables": 1800}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 16 --partition 7,4,4 --cnf certificates/n16_7-4-4.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 163294, "cnf": "certificates/n16_7-4-4.cnf", "complete_partition_set": [[7, 6, 2], [7, 5, 3], [7, 4, 4], [6, 6, 3], [6, 5, 4], [5, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 48048, "degree_at_most_6": 102960, "neighbour_colour_forward_colour": 720, "neighbour_colour_forward_edge": 720, "neighbour_colour_reverse": 720, "neighbour_each_colour_at_least_2": 720, "neighbourhood_bipartite_negative": 1680, "neighbourhood_bipartite_positive": 1680, "root_neighbourhood": 15, "root_partition": 15, "witness_at_least_one_colour": 240, "witness_at_most_one_colour": 720, "witness_colour_anchor": 16, "witness_properness": 5040}, "order": 16, "partition": [7, 4, 4], "variables": 1800}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 16 --partition 6,6,3 --cnf certificates/n16_6-6-3.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 163294, "cnf": "certificates/n16_6-6-3.cnf", "complete_partition_set": [[7, 6, 2], [7, 5, 3], [7, 4, 4], [6, 6, 3], [6, 5, 4], [5, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 48048, "degree_at_most_6": 102960, "neighbour_colour_forward_colour": 720, "neighbour_colour_forward_edge": 720, "neighbour_colour_reverse": 720, "neighbour_each_colour_at_least_2": 720, "neighbourhood_bipartite_negative": 1680, "neighbourhood_bipartite_positive": 1680, "root_neighbourhood": 15, "root_partition": 15, "witness_at_least_one_colour": 240, "witness_at_most_one_colour": 720, "witness_colour_anchor": 16, "witness_properness": 5040}, "order": 16, "partition": [6, 6, 3], "variables": 1800}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 16 --partition 6,5,4 --cnf certificates/n16_6-5-4.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 163294, "cnf": "certificates/n16_6-5-4.cnf", "complete_partition_set": [[7, 6, 2], [7, 5, 3], [7, 4, 4], [6, 6, 3], [6, 5, 4], [5, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 48048, "degree_at_most_6": 102960, "neighbour_colour_forward_colour": 720, "neighbour_colour_forward_edge": 720, "neighbour_colour_reverse": 720, "neighbour_each_colour_at_least_2": 720, "neighbourhood_bipartite_negative": 1680, "neighbourhood_bipartite_positive": 1680, "root_neighbourhood": 15, "root_partition": 15, "witness_at_least_one_colour": 240, "witness_at_most_one_colour": 720, "witness_colour_anchor": 16, "witness_properness": 5040}, "order": 16, "partition": [6, 5, 4], "variables": 1800}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 16 --partition 5,5,5 --cnf certificates/n16_5-5-5.base.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 163294, "cnf": "certificates/n16_5-5-5.base.cnf", "complete_partition_set": [[7, 6, 2], [7, 5, 3], [7, 4, 4], [6, 6, 3], [6, 5, 4], [5, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 48048, "degree_at_most_6": 102960, "neighbour_colour_forward_colour": 720, "neighbour_colour_forward_edge": 720, "neighbour_colour_reverse": 720, "neighbour_each_colour_at_least_2": 720, "neighbourhood_bipartite_negative": 1680, "neighbourhood_bipartite_positive": 1680, "root_neighbourhood": 15, "root_partition": 15, "witness_at_least_one_colour": 240, "witness_at_most_one_colour": 720, "witness_colour_anchor": 16, "witness_properness": 5040}, "order": 16, "partition": [5, 5, 5], "variables": 1800}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 17 --partition 7,7,2 --cnf certificates/n17_7-7-2.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 283337, "cnf": "certificates/n17_7-7-2.cnf", "complete_partition_set": [[7, 7, 2], [7, 6, 3], [7, 5, 4], [6, 6, 4], [6, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 74256, "degree_at_most_6": 194480, "neighbour_colour_forward_colour": 816, "neighbour_colour_forward_edge": 816, "neighbour_colour_reverse": 816, "neighbour_each_colour_at_least_2": 816, "neighbourhood_bipartite_negative": 2040, "neighbourhood_bipartite_positive": 2040, "root_neighbourhood": 16, "root_partition": 16, "witness_at_least_one_colour": 272, "witness_at_most_one_colour": 816, "witness_colour_anchor": 17, "witness_properness": 6120}, "order": 17, "partition": [7, 7, 2], "variables": 2040}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 17 --partition 7,6,3 --cnf certificates/n17_7-6-3.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 283337, "cnf": "certificates/n17_7-6-3.cnf", "complete_partition_set": [[7, 7, 2], [7, 6, 3], [7, 5, 4], [6, 6, 4], [6, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 74256, "degree_at_most_6": 194480, "neighbour_colour_forward_colour": 816, "neighbour_colour_forward_edge": 816, "neighbour_colour_reverse": 816, "neighbour_each_colour_at_least_2": 816, "neighbourhood_bipartite_negative": 2040, "neighbourhood_bipartite_positive": 2040, "root_neighbourhood": 16, "root_partition": 16, "witness_at_least_one_colour": 272, "witness_at_most_one_colour": 816, "witness_colour_anchor": 17, "witness_properness": 6120}, "order": 17, "partition": [7, 6, 3], "variables": 2040}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 17 --partition 7,5,4 --cnf certificates/n17_7-5-4.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 283337, "cnf": "certificates/n17_7-5-4.cnf", "complete_partition_set": [[7, 7, 2], [7, 6, 3], [7, 5, 4], [6, 6, 4], [6, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 74256, "degree_at_most_6": 194480, "neighbour_colour_forward_colour": 816, "neighbour_colour_forward_edge": 816, "neighbour_colour_reverse": 816, "neighbour_each_colour_at_least_2": 816, "neighbourhood_bipartite_negative": 2040, "neighbourhood_bipartite_positive": 2040, "root_neighbourhood": 16, "root_partition": 16, "witness_at_least_one_colour": 272, "witness_at_most_one_colour": 816, "witness_colour_anchor": 17, "witness_properness": 6120}, "order": 17, "partition": [7, 5, 4], "variables": 2040}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 17 --partition 6,6,4 --cnf certificates/n17_6-6-4.base.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 283337, "cnf": "certificates/n17_6-6-4.base.cnf", "complete_partition_set": [[7, 7, 2], [7, 6, 3], [7, 5, 4], [6, 6, 4], [6, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 74256, "degree_at_most_6": 194480, "neighbour_colour_forward_colour": 816, "neighbour_colour_forward_edge": 816, "neighbour_colour_reverse": 816, "neighbour_each_colour_at_least_2": 816, "neighbourhood_bipartite_negative": 2040, "neighbourhood_bipartite_positive": 2040, "root_neighbourhood": 16, "root_partition": 16, "witness_at_least_one_colour": 272, "witness_at_most_one_colour": 816, "witness_colour_anchor": 17, "witness_properness": 6120}, "order": 17, "partition": [6, 6, 4], "variables": 2040}
+[exit_status=0]
+$ python3 scripts/verify_base_cnf.py --order 17 --partition 6,5,5 --cnf certificates/n17_6-5-5.base.cnf
+{"cardinality_schemas_truth_table_checked": true, "clause_multiset_exact": true, "clauses": 283337, "cnf": "certificates/n17_6-5-5.base.cnf", "complete_partition_set": [[7, 7, 2], [7, 6, 3], [7, 5, 4], [6, 6, 4], [6, 5, 5]], "cuts": 0, "families": {"degree_at_least_6": 74256, "degree_at_most_6": 194480, "neighbour_colour_forward_colour": 816, "neighbour_colour_forward_edge": 816, "neighbour_colour_reverse": 816, "neighbour_each_colour_at_least_2": 816, "neighbourhood_bipartite_negative": 2040, "neighbourhood_bipartite_positive": 2040, "root_neighbourhood": 16, "root_partition": 16, "witness_at_least_one_colour": 272, "witness_at_most_one_colour": 816, "witness_colour_anchor": 17, "witness_properness": 6120}, "order": 17, "partition": [6, 5, 5], "variables": 2040}
+[exit_status=0]
+base_encodings=verified
+$ python3 scripts/verify_symmetry_n16_555.py --base certificates/n16_5-5-5.base.cnf --augmented certificates/n16_5-5-5.cnf
+{"augmented": {"clause_multiset_exact": true, "clause_sequence_exact": true, "clauses": 167836, "maximum_literal": 2557, "variables": 2557}, "base": {"clauses": 163294, "maximum_literal": 1800, "variables": 1800}, "comparators": {"appended_clauses": 4542, "auxiliary_variables": 757, "first_prefix_gate_complete": true, "later_prefix_gate_complete": true, "whole_comparator_assignments_checked": 1364, "width_max": 75, "width_min": 20}, "edge_map": {"all_edges": 120, "free_cross_class_edges": 75, "free_edge_action_bijective_for_all_group_elements": true}, "group": {"orbit_non_elimination": "the lexicographically least member of each finite full-group orbit satisfies every selected group inequality", "order": 10368, "selected_actions_inside_group": true, "selected_nonidentity_factor_actions": 23}}
+[exit_status=0]
+$ python3 scripts/verify_symmetry_n17.py --order 17 --partition 6,6,4 --base certificates/n17_6-6-4.base.cnf --augmented certificates/n17_6-6-4.cnf
+{"augmented": {"clause_multiset_exact": true, "clause_sequence_exact": true, "clauses": 284987, "maximum_literal": 2315, "variables": 2315}, "base": {"clauses": 283337, "maximum_literal": 2040, "variables": 2040}, "comparators": {"appended_clauses": 1650, "auxiliary_variables": 275, "prefix_gate_truth_tables_complete": true, "whole_comparator_assignments_checked": 1364, "width_max": 78, "width_min": 20}, "edge_map": {"all_edges": 136, "free_cross_class_edges": 84, "full_group_action_bijective": true}, "group": {"generated_closure_order": 18432, "orbit_non_elimination": "a full-orbit lex minimum satisfies every selected generator inequality", "order": 18432, "selected_actions_inside_group": true, "selected_generators": 11}, "order": 17, "partition": [6, 6, 4]}
+[exit_status=0]
+$ python3 scripts/verify_symmetry_n17.py --order 17 --partition 6,5,5 --base certificates/n17_6-5-5.base.cnf --augmented certificates/n17_6-5-5.cnf
+{"augmented": {"clause_multiset_exact": true, "clause_sequence_exact": true, "clauses": 285023, "maximum_literal": 2321, "variables": 2321}, "base": {"clauses": 283337, "maximum_literal": 2040, "variables": 2040}, "comparators": {"appended_clauses": 1686, "auxiliary_variables": 281, "prefix_gate_truth_tables_complete": true, "whole_comparator_assignments_checked": 1364, "width_max": 80, "width_min": 20}, "edge_map": {"all_edges": 136, "free_cross_class_edges": 85, "full_group_action_bijective": true}, "group": {"generated_closure_order": 13824, "orbit_non_elimination": "a full-orbit lex minimum satisfies every selected generator inequality", "order": 13824, "selected_actions_inside_group": true, "selected_generators": 11}, "order": 17, "partition": [6, 5, 5]}
+[exit_status=0]
+symmetry_encodings=verified
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n16_7-6-2.cnf certificates/n16_7-6-2.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 1800 variables and 163294 clauses
+
+c finished parsing, read 2979441 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2297 of 163294 clauses in core                            
+
+c 5771 of 53565 lemmas in core using 99488 resolution steps
+
+c 940 RAT lemmas in core; 958 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.969 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n16_7-5-3.cnf certificates/n16_7-5-3.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 1800 variables and 163294 clauses
+
+c finished parsing, read 2996328 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 2320 of 163294 clauses in core                            
+
+c 5217 of 51446 lemmas in core using 102109 resolution steps
+
+c 749 RAT lemmas in core; 840 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.725 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n16_7-4-4.cnf certificates/n16_7-4-4.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 1800 variables and 163294 clauses
+
+c finished parsing, read 2977358 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1336 of 163294 clauses in core                            
+
+c 4565 of 50397 lemmas in core using 96959 resolution steps
+
+c 369 RAT lemmas in core; 908 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.628 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n16_6-6-3.cnf certificates/n16_6-6-3.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 1800 variables and 163294 clauses
+
+c finished parsing, read 7811808 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5381 of 163294 clauses in core                            
+
+c 40170 of 138824 lemmas in core using 1129989 resolution steps
+
+c 1557 RAT lemmas in core; 13359 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.117 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n16_6-5-4.cnf certificates/n16_6-5-4.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 1800 variables and 163294 clauses
+
+c finished parsing, read 11866254 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 5576 of 163294 clauses in core                            
+
+c 55534 of 199005 lemmas in core using 1329436 resolution steps
+
+c 1630 RAT lemmas in core; 19573 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 2.432 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n16_5-5-5.cnf certificates/n16_5-5-5.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 2557 variables and 167836 clauses
+
+c finished parsing, read 20407152 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 9838 of 167836 clauses in core                            
+
+c 216719 of 372700 lemmas in core using 6387941 resolution steps
+
+c 3553 RAT lemmas in core; 91711 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 13.431 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n17_7-7-2.cnf certificates/n17_7-7-2.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 2040 variables and 283337 clauses
+
+c finished parsing, read 12604109 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 7482 of 283337 clauses in core                            
+
+c 50740 of 185085 lemmas in core using 1319862 resolution steps
+
+c 1656 RAT lemmas in core; 19914 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.886 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n17_7-6-3.cnf certificates/n17_7-6-3.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 2040 variables and 283337 clauses
+
+c finished parsing, read 16529744 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 6506 of 283337 clauses in core                            
+
+c 67479 of 239984 lemmas in core using 1820963 resolution steps
+
+c 1877 RAT lemmas in core; 30099 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 5.164 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n17_7-5-4.cnf certificates/n17_7-5-4.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 2040 variables and 283337 clauses
+
+c finished parsing, read 13595135 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4955 of 283337 clauses in core                            
+
+c 58484 of 190718 lemmas in core using 1544121 resolution steps
+
+c 833 RAT lemmas in core; 31078 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 3.274 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n17_6-6-4.cnf certificates/n17_6-6-4.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 2315 variables and 284987 clauses
+
+c finished parsing, read 68598298 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 14258 of 284987 clauses in core                            
+
+c 594779 of 995184 lemmas in core using 20175076 resolution steps
+
+c 2330 RAT lemmas in core; 389757 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 46.776 seconds
+[exit_status=0]
+$ /Users/dusk/open_problem_mining/dirac944_release/tools/drat-trim/drat-trim certificates/n17_6-5-5.cnf certificates/n17_6-5-5.drat
+
+c turning on binary mode checking
+
+c parsing input formula with 2321 variables and 285023 clauses
+
+c finished parsing, read 105373348 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 13155 of 285023 clauses in core                            
+
+c 682671 of 1459017 lemmas in core using 22850634 resolution steps
+
+c 1292 RAT lemmas in core; 423537 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 60.752 seconds
+[exit_status=0]
+drat_proofs=verified
+status=VERIFIED
+exit_status: 0

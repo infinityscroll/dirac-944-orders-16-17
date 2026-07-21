@@ -1,0 +1,5 @@
+# Certificates are distributed as a release asset, not as Git objects.
+/certificates/
+/*.tar.zst
+__pycache__/
+*.py[cod]

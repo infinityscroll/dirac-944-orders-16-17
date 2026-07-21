@@ -1,0 +1,140 @@
+{
+  "statement": "No simple 6-regular (4,1)-graph has order 16 or 17.",
+  "cases": [
+    {
+      "order": 16,
+      "partition": [7, 6, 2],
+      "base_cnf": "certificates/n16_7-6-2.cnf",
+      "proof_cnf": "certificates/n16_7-6-2.cnf",
+      "cnf_sha256": "11dc19f61b40153416871db5654c4800c93f1db1334d24677178584c07838e71",
+      "drat": "certificates/n16_7-6-2.drat",
+      "drat_sha256": "bcc71483ed6be86c97d1dfa6606d17d9e96827d658dfdf0eec2a605610dbd34b",
+      "lrat": "certificates/n16_7-6-2.lrat",
+      "lrat_sha256": "a02e2fdb686682761621df9c9944e5ed58f6477cf1351249345eca3b4f6fbdd5",
+      "symmetry": null
+    },
+    {
+      "order": 16,
+      "partition": [7, 5, 3],
+      "base_cnf": "certificates/n16_7-5-3.cnf",
+      "proof_cnf": "certificates/n16_7-5-3.cnf",
+      "cnf_sha256": "fe243ff0839b4581685b1ec7b07432afa9bf00805d999a199464e1c564e310a3",
+      "drat": "certificates/n16_7-5-3.drat",
+      "drat_sha256": "d10f947277265c9edf71dfadd4d03353426ae876a2848d214bdc5e28ca8866b0",
+      "lrat": "certificates/n16_7-5-3.lrat",
+      "lrat_sha256": "b3ef7a27f229f2c8cea738b13a7c18cba3bdc1cb2b19ac4a57339d0bbf292596",
+      "symmetry": null
+    },
+    {
+      "order": 16,
+      "partition": [7, 4, 4],
+      "base_cnf": "certificates/n16_7-4-4.cnf",
+      "proof_cnf": "certificates/n16_7-4-4.cnf",
+      "cnf_sha256": "48657019fea9a5044fe8889ca7c8d37dd903505d3141e30ec2caf8be2ce5f37b",
+      "drat": "certificates/n16_7-4-4.drat",
+      "drat_sha256": "c4ecd4dce633b63d66e185881c12ba6d0bc299443718b09f8f50082eac8e3ddb",
+      "lrat": "certificates/n16_7-4-4.lrat",
+      "lrat_sha256": "f2c2bb26ba525a4faadfce09fab445783773405e0d88b22c3670caf76817b1ad",
+      "symmetry": null
+    },
+    {
+      "order": 16,
+      "partition": [6, 6, 3],
+      "base_cnf": "certificates/n16_6-6-3.cnf",
+      "proof_cnf": "certificates/n16_6-6-3.cnf",
+      "cnf_sha256": "f14a2a001c525eb377baa490718f4ef1d3975c40dd14a12e2f10c73132cc5f2d",
+      "drat": "certificates/n16_6-6-3.drat",
+      "drat_sha256": "80ada9ea87909764297adac7fed373f6b43f29a20eb6c7f62ef1b8de83479bb2",
+      "lrat": "certificates/n16_6-6-3.lrat",
+      "lrat_sha256": "2c01ef684eacb8b5f9fb5def9ce92a2e6f836bc0f6f2874d3b63a207977fb75a",
+      "symmetry": null
+    },
+    {
+      "order": 16,
+      "partition": [6, 5, 4],
+      "base_cnf": "certificates/n16_6-5-4.cnf",
+      "proof_cnf": "certificates/n16_6-5-4.cnf",
+      "cnf_sha256": "da9319f65fa4910dfc9eafd557552d452b582b3e74d9a89aceb0598ec7e25e07",
+      "drat": "certificates/n16_6-5-4.drat",
+      "drat_sha256": "9836411bfc73bdeb00ab5efa8553a95440a60791d1362f3d20175b8371596154",
+      "lrat": "certificates/n16_6-5-4.lrat",
+      "lrat_sha256": "6ad83c8ffca12e6a5dd9db6b40523282c7bcacbfc54bf0ebd7e25fff77790e3c",
+      "symmetry": null
+    },
+    {
+      "order": 16,
+      "partition": [5, 5, 5],
+      "base_cnf": "certificates/n16_5-5-5.base.cnf",
+      "base_sha256": "82cce2b1a22a777eb5c6876d75efbd3d8347af74eed53fe47ad32e7aa83040a6",
+      "proof_cnf": "certificates/n16_5-5-5.cnf",
+      "cnf_sha256": "df562e16629b9ed6a7980a388750a911b00ee01f1b74ca76502547f30f81b4a9",
+      "drat": "certificates/n16_5-5-5.drat",
+      "drat_sha256": "ec0123ac6ff55057b524658ad910a2da8abff43e9547b2ffc14f46838a400b60",
+      "lrat": "certificates/n16_5-5-5.lrat",
+      "lrat_sha256": "b7425d49ee3e850d0dc7b127cdb858bdaaed9ea0d09af328bffb4257462b6e8f",
+      "symmetry": "n16_factors"
+    },
+    {
+      "order": 17,
+      "partition": [7, 7, 2],
+      "base_cnf": "certificates/n17_7-7-2.cnf",
+      "proof_cnf": "certificates/n17_7-7-2.cnf",
+      "cnf_sha256": "dcb34a23a9bca8cc404d63d3e9661e3963fb573828012719e68dab60cfe9c5da",
+      "drat": "certificates/n17_7-7-2.drat",
+      "drat_sha256": "ba30b3e6db9a5461891f1289f58254c626cfaef186a9edb9099fa0723fd61a7b",
+      "lrat": "certificates/n17_7-7-2.lrat",
+      "lrat_sha256": "5ee49f32d66dbfa67a220c73db37b3b5866b262138df850bd0fd442e60e9f070",
+      "symmetry": null
+    },
+    {
+      "order": 17,
+      "partition": [7, 6, 3],
+      "base_cnf": "certificates/n17_7-6-3.cnf",
+      "proof_cnf": "certificates/n17_7-6-3.cnf",
+      "cnf_sha256": "8bdf38c6e85f9dacd50436feb0987a7564403ee2dbb210ec8b5ceb55cc1dfbf5",
+      "drat": "certificates/n17_7-6-3.drat",
+      "drat_sha256": "38376cc1d61130a7f595ae016afffa0c7115d061139ad4b834bb052186feae19",
+      "lrat": "certificates/n17_7-6-3.lrat",
+      "lrat_sha256": "b931db44836ec3bc8e4466730236d198a3b00a8ef7cc5f71760a42509a82b4b1",
+      "symmetry": null
+    },
+    {
+      "order": 17,
+      "partition": [7, 5, 4],
+      "base_cnf": "certificates/n17_7-5-4.cnf",
+      "proof_cnf": "certificates/n17_7-5-4.cnf",
+      "cnf_sha256": "aec33573afdc440e7b8474efe36f5691043cdf2a46c4749b4cd0825a9db93c8d",
+      "drat": "certificates/n17_7-5-4.drat",
+      "drat_sha256": "05a7bd57e2056a42176ae2e9d87b37fcd0c3e536e9f88585c1361fa760374274",
+      "lrat": "certificates/n17_7-5-4.lrat",
+      "lrat_sha256": "34da30bc964c3925c6bf1fbc15b7cf628166bc11452a0ed86e87d418b3f7e1c7",
+      "symmetry": null
+    },
+    {
+      "order": 17,
+      "partition": [6, 6, 4],
+      "base_cnf": "certificates/n17_6-6-4.base.cnf",
+      "base_sha256": "614f4fcdd223fa2dd6e4b9e7bf01f9554ae671a8545458873e943600d3f14e8a",
+      "proof_cnf": "certificates/n17_6-6-4.cnf",
+      "cnf_sha256": "c0f11e19c98f00a1070c10c5752c7831914430b4bdff6bbdb4c752022fefdfbd",
+      "drat": "certificates/n17_6-6-4.drat",
+      "drat_sha256": "ac544ff2a76babd4aad1313b0f6aff111572a197349e236e7e6dbf109fdba597",
+      "lrat": "certificates/n17_6-6-4.lrat",
+      "lrat_sha256": "ca0573811341e7b4fe49f66ffa0ecdb6a506381d5762dc3ce91632f9ba5650f8",
+      "symmetry": "n17_generators"
+    },
+    {
+      "order": 17,
+      "partition": [6, 5, 5],
+      "base_cnf": "certificates/n17_6-5-5.base.cnf",
+      "base_sha256": "fd2bccd65b0d39738f9d169e438633c8b96563a2b80bf6cab2b934d82d68333c",
+      "proof_cnf": "certificates/n17_6-5-5.cnf",
+      "cnf_sha256": "03060193289597184733ea63e42c9fd4238fe0367b461dee8b0791316f6013fe",
+      "drat": "certificates/n17_6-5-5.drat",
+      "drat_sha256": "355652c314385ebc91c4136cae4d38204c80c2d41a3c4250bbd2124c975bcbb4",
+      "lrat": "certificates/n17_6-5-5.lrat",
+      "lrat_sha256": "cffb85440c5deae98d117d8c3c38393dc5d88d51eb007d19af35c78b1bf2dab0",
+      "symmetry": "n17_generators"
+    }
+  ]
+}
